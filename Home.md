@@ -32,4 +32,4 @@ zrep is released under the MIT License.
 
 For more detailed information and usage instructions, please refer to the zrep documentation.
 
-Happy Zsh packaging with zrep![1]
+Happy Zsh packaging with zrep!
