@@ -4,6 +4,7 @@
 
 1. Clone the `zrep` [repository](https://git.kekepower.com/kekePower/zrep) to your local machine.
 2. Run the script with `zrep init` to initialize the installation process.
+3. Copy or sym link zrep to a directory in your `PATH`. I use `$HOME/bin/`.
 
 ### Configuration
 
