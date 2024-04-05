@@ -11,6 +11,10 @@ Welcome to the official Wiki for [zrep](https://git.kekepower.com/kekePower/zrep
 - **Modular Design:** Supports the installation, removal, and management of Zsh addons and scripts.
 - **Configuration via `.zreprc`:** Customizable settings through a dedicated configuration file.
 
+## How it all works
+
+I've written a short document on [How it all works](How-it-all-works.md) that is, for the moment, an brief introduction to **zrep** and the back-end.
+
 ## Getting Started
 
 ### Create your own scripts
