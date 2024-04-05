@@ -1,9 +1,9 @@
 # How to create your own script
 
-The scripts used in `zrep` are using the `autoload` function of Zsh. This means that your script have to be in `$fpath` to be found by Zsh.
-This is where `zrep` comes in.
+The scripts used in `zpi` are using the `autoload` function of Zsh. This means that your script have to be in `$fpath` to be found by Zsh.
+This is where `zpi` comes in.
 
-`zrep` is created to handle the installation and management of scripts.
+`zpi` is created to handle the installation and management of scripts.
 
 ## Create your script
 
@@ -17,8 +17,8 @@ Example:
 
 Based on my research, it is possible to have functions within the main function, so it should be possible to create complex and very interesting scripts for the community.
 
-`zrep` depends on one file to display help information to the user.
-Using `zrep author/package help` will display the information in the file `USAGE`.
+`zpi` depends on one file to display help information to the user.
+Using `zpi author/package help` will display the information in the file `USAGE`.
 
 The file `README.md` is used on the web page when people visit your package page. This file is optional, but highly recommended.
 
