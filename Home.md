@@ -2,14 +2,14 @@
 
 Welcome to the official Wiki for [zpi](https://git.kekepower.com/kekePower/zpi), a comprehensive Zsh Repository Tool designed to enhance your Zsh experience. Developed with flexibility and ease of use in mind, `zpi` allows for the efficient management of Zsh functions, scripts, and addons.
 
-`zpi` is meant to be used on a per user basis and not globally. This means that you, the user, have full control over what is installed and activated.
+**zpi** is meant to be used on a per user basis and not globally. This means that you, the user, have full control over what is installed and activated.
 
 ## Features
 
-- **Version Control:** Easily track the version of your `zpi` installation with a straightforward versioning system.
-- **Dynamic Function Path Management:** Automatically adds directories containing at least one file to `fpath`.
+- **Version Control:** Easily track the version of your **zpi** installation with a straightforward versioning system.
+- **Dynamic Function Path Management:** Automatically adds directories containing at least one file to **fpath**.
 - **Modular Design:** Supports the installation, removal, and management of Zsh addons and scripts.
-- **Configuration via `.zreprc`:** Customizable settings through a dedicated configuration file.
+- **Configuration via _.zreprc_:** Customizable settings through a dedicated configuration file.
 
 ## How it all works
 
@@ -36,4 +36,4 @@ To create you own scripts, follow this How-to.
 
 ## License
 
-`zpi` is licensed under the [MIT License](https://git.kekepower.com/kekePower/zpi/src/branch/main/LICENSE).
+**zpi** is licensed under the [MIT License](https://git.kekepower.com/kekePower/zpi/src/branch/main/LICENSE).
