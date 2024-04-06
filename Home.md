@@ -19,11 +19,11 @@ I've written a short document on [How it all works](How-it-all-works.md) that is
 
 ### Create your own scripts
 
-To create you own scripts, follow this How-to.
+To begin **[creating your scripts](Create-Your-Script.md)**, this is a good place to start.
 
-**[Create Your Script](Create-Your-Script.md)**
+### Installing zpi
 
-### [Installation](Installing-zpi.md)
+Here is a brief overview on how [to install zpi](Installing-zpi.md)
 
 ## Usage
 
